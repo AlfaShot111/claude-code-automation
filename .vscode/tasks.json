@@ -1,0 +1,64 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Open Session: Project 1",
+            "type": "shell",
+            "command": "${workspaceFolder}/.vscode/open_session.sh proj1",
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "new",
+                "showReuseMessage": false
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Open Session: Project 2",
+            "type": "shell",
+            "command": "${workspaceFolder}/.vscode/open_session.sh proj2",
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "new",
+                "showReuseMessage": false
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Open All Sessions",
+            "dependsOn": [
+                "Open Session: Project 1",
+                "Open Session: Project 2"
+            ],
+            "dependsOrder": "parallel",
+            "problemMatcher": []
+        },
+        {
+            "label": "Launch Interactive Menu",
+            "type": "shell",
+            "command": "ccl",
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": true,
+                "panel": "new"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Session Manager",
+            "type": "shell",
+            "command": "ccla",
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": true,
+                "panel": "new"
+            },
+            "problemMatcher": []
+        }
+    ]
+}

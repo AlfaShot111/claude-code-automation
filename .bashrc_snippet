@@ -1,0 +1,28 @@
+# ═══════════════════════════════════════════════════════
+# CLAUDE CODE AUTOMATION
+# ═══════════════════════════════════════════════════════
+# Add this snippet to your ~/.bashrc file
+#
+# Instructions:
+#   1. nano ~/.bashrc
+#   2. Copy and paste this entire block at the end
+#   3. Change the path to match your installation location
+#   4. Save and exit (Ctrl+X, Y, Enter)
+#   5. Reload: source ~/.bashrc
+
+# Load Claude Code shortcuts
+if [ -f "$HOME/claude_automation/claude_shortcuts.sh" ]; then
+    source "$HOME/claude_automation/claude_shortcuts.sh"
+fi
+
+# ═══════════════════════════════════════════════════════
+# CUSTOMIZATION (Optional)
+# ═══════════════════════════════════════════════════════
+
+# Override default projects directory
+# export PROJECTS_BASE="$HOME/my_projects"
+
+# Load custom configuration
+# if [ -f "$HOME/claude_automation/config.sh" ]; then
+#     source "$HOME/claude_automation/config.sh"
+# fi
